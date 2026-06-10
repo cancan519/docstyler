@@ -1,0 +1,2 @@
+"""DocStyler GUI package."""
+

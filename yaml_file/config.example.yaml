@@ -1,0 +1,151 @@
+scope:
+  include_table_paragraphs: true  # 表格内段落应用样式
+
+level_mapping:
+  default_body_style: KT-Body  # 全局默认正文样式
+  heading_styles:
+    0: KT-Title0  # 一级大标题（学校名、开题报告主标题）
+    1: KT-Title1  # 二级标题（1.1、参考文献：等模块标题）
+    2: KT-Title2  # 三级标题（1.2.1、2.1.1等子模块标题）
+  text_patterns:
+    # 一级大标题匹配（无编号核心标题）
+    - pattern: '^山 西 晋 中 理 工 学 院|^毕业设计开题报告|^开题报告填写要求'
+      level: 0
+    # 二级标题匹配（X.X 数字编号格式）
+    - pattern: '^[0-9]{1,2}\.[0-9]{1,2}'
+      level: 1
+    # 三级标题匹配（X.X.X 数字编号格式）
+    - pattern: '^[0-9]{1,2}\.[0-9]{1,2}\.[0-9]{1,2}'
+      level: 2
+    # 二级标题补充（纯文字模块标题）
+    - pattern: '^参考文献：|^指导教师意见：|^所在学院审查意见：'
+      level: 1
+
+styles:
+  # ===================== 0级：一级大标题 =====================
+  KT-Title0:
+    font:
+      ascii: "Times New Roman"
+      eastAsia: "黑体"
+      size_pt: 22        # 二号字体=22pt
+      bold: true
+    paragraph:
+      alignment: center  # 居中对齐
+      line_spacing: 1.5  # 1.5倍行距
+      space_before_pt: 0 # 段前间距0pt
+      space_after_pt: 0  # 段后间距0pt
+      first_line_indent_chars: 0 # 无首行缩进
+
+  # ===================== 1级：二级标题 =====================
+  KT-Title1:
+    font:
+      ascii: "Times New Roman"
+      eastAsia: "黑体"
+      size_pt: 15        # 小三号字体=15pt
+      bold: true
+    paragraph:
+      alignment: left     # 左对齐
+      line_spacing: 1.5
+      space_before_pt: 0
+      space_after_pt: 0
+      first_line_indent_chars: 0
+
+  # ===================== 2级：三级标题 =====================
+  KT-Title2:
+    font:
+      ascii: "Times New Roman"
+      eastAsia: "黑体"
+      size_pt: 14        # 四号字体=14pt
+      bold: true
+    paragraph:
+      alignment: left
+      line_spacing: 1.5
+      space_before_pt: 0
+      space_after_pt: 0
+      first_line_indent_chars: 0
+
+  # ===================== 核心：正文样式 =====================
+  KT-Body:
+    font:
+      ascii: "Times New Roman"
+      eastAsia: "宋体"
+      size_pt: 12        # 小四号字体=12pt
+      bold: false
+    paragraph:
+      alignment: left               # 左对齐
+      line_spacing: 1.5             # 1.5倍行距
+      first_line_indent_chars: 2    # 首行缩进2字符
+      space_before_pt: 0
+      space_after_pt: 0
+
+  # ===================== 表格相关样式 =====================
+  # 表格标题/表头
+  KT-TableTitle:
+    font:
+      ascii: "Times New Roman"
+      eastAsia: "黑体"
+      size_pt: 12        # 小四黑体
+      bold: true
+    paragraph:
+      alignment: center  # 居中
+      line_spacing: 1.5
+      space_before_pt: 0
+      space_after_pt: 6  # 与表格间留6pt间距
+      first_line_indent_chars: 0
+  # 表格内容
+  KT-TableCell:
+    font:
+      ascii: "Times New Roman"
+      eastAsia: "宋体"
+      size_pt: 12        # 小四宋体
+      bold: false
+    paragraph:
+      alignment: left
+      line_spacing: 1.5
+      first_line_indent_chars: 0  # 表格内无首行缩进
+      space_before_pt: 0
+      space_after_pt: 0
+
+  # ===================== 图表相关样式 =====================
+  # 图表题
+  KT-FigureTitle:
+    font:
+      ascii: "Times New Roman"
+      eastAsia: "黑体"
+      size_pt: 9         # 小五号字体=9pt
+      bold: true
+    paragraph:
+      alignment: center  # 居中
+      line_spacing: 1.5
+      space_before_pt: 6  # 与图表间留6pt间距
+      space_after_pt: 0
+      first_line_indent_chars: 0
+
+  # ===================== 参考文献样式（完整补全） =====================
+  KT-Reference:
+    font:
+      ascii: "Times New Roman"  # 英文/数字用Times New Roman
+      eastAsia: "宋体"          # 中文用宋体
+      size_pt: 12               # 小四号字体
+      bold: false
+    paragraph:
+      alignment: left           # 左对齐
+      line_spacing: 1.5         # 1.5倍行距
+      first_line_indent_chars: 0 # 无首行缩进
+      hanging_indent_chars: 2   # 悬挂缩进2字符（国标核心要求）
+      space_before_pt: 0
+      space_after_pt: 0
+
+  # ===================== 签名/日期栏样式 =====================
+  KT-Sign:
+    font:
+      ascii: "Times New Roman"
+      eastAsia: "宋体"
+      size_pt: 12        # 小四宋体
+      bold: false
+    paragraph:
+      alignment: right   # 右对齐
+      line_spacing: 1.5
+      first_line_indent_chars: 0
+      space_before_pt: 24  # 与正文间留24pt（2行）间距
+      space_after_pt: 0

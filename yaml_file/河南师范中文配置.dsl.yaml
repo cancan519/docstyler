@@ -1,0 +1,519 @@
+# 河南师范大学本科毕业文档格式规范 DSL 配置文件
+# 基于 2026年1月24日修改的模板文档生成
+# 编码: UTF-8
+
+# 文档基本信息
+document_type: "本科毕业文档"
+university: "河南师范大学"
+language: "zh"  # 中文为主，含英文摘要
+template_version: "2026-01-24"
+
+# ==================== 基础设置 ====================
+page_setup:
+  paper_size: "A4"  # 210mm × 297mm
+  margins:
+    top: "2.54cm"    # 标准页边距
+    bottom: "2.54cm"
+    left: "3.17cm"
+    right: "3.17cm"
+  orientation: "portrait"  # 纵向
+
+  header:
+    height: "1.5cm"  # 标准页眉高度
+    font: "宋体"
+    font_size: "五号"
+    content: "河南师范大学本科毕业文档"  # 模板未明确，按常规设置
+    show_ruler_line: true  # 显示页眉横线
+    rule: "声明页无页眉横线，更无页眉"  # 特殊说明
+
+  footer:
+    height: "1.5cm"
+    content: ""  # 页脚通常只放页码
+
+page_numbering:
+  rule: "摘要、目录用罗马数字，正文用阿拉伯数字"  # 模板明确
+  preliminary:  # 前置部分
+    start_page: "i"  # 从罗马数字i开始
+    font: "Times New Roman"
+    font_size: "小五"
+    alignment: "center"
+    location: "页脚居中"
+    exclude_pages: ["声明页"]  # 声明页不编页码
+
+  body:  # 正文部分
+    start_page: "1"  # 从阿拉伯数字1开始
+    font: "Times New Roman"
+    font_size: "小五"
+    alignment: "center"
+    location: "页脚居中"
+    continue_from_preliminary: false  # 重新开始编号
+
+# ==================== 封面 ====================
+cover:
+  title: "河南师范大学本科毕业文档"
+  title_font: "黑体"
+  title_size: "一号"  # 模板未明确，按常规设置
+  title_alignment: "center"
+  title_margin_top: "2cm"
+
+  elements:
+    student_id:
+      label: "学号："
+      value_format: "XXXXXXXX"
+      label_font: "黑体"
+      label_size: "四号"
+      alignment: "center"
+
+    paper_title:
+      label: ""  # 无标签，直接是题目
+      value: "电子财务预算管理平台的设计与实现"  # 示例题目
+      font: "华文中宋"
+      size: "20磅"  # 模板明确
+      bold: true
+      alignment: "center"
+      margin: "2cm 0"  # 上下间距
+
+    college_info:
+      items:
+        - label: "学院名称："
+          value: "软件学院"
+        - label: "专业名称："
+          value: "XXXX"
+        - label: "年级班别："
+          value: "XXXX级XXXXX"
+        - label: "姓　　名："
+          value: "XXX"
+        - label: "指导教师："
+          value: "XXX"
+      label_font: "黑体"
+      label_size: "小三"
+      value_underline: true  # 横线
+      value_alignment: "center"  # 横线上内容居中
+      alignment: "center"
+      line_spacing: "1.5倍"
+
+    date:
+      value: "XXXX年XX月"
+      font: "宋体"
+      size: "小三"  # 模板未明确，按常规
+      alignment: "center"
+      margin_top: "1cm"
+
+# ==================== 特殊页面 ====================
+special_pages:
+  declaration:  # 声明页
+    title: "声 明"
+    title_font: "黑体"
+    title_size: "小三"  # 模板未明确，按常规
+    title_alignment: "center"
+
+    content: "本文档所含内容是在指导教师的指导下，由学生本人通过科学的研究方法获得的。文档所使用数据等无抄袭他人成果情况，学生本人对文档的内容和方法的真实性负全部责任。\n\n文档经导师审核，同意参加学院组织的本科生毕业文档答辩，并按照答辩意见对文档进行了修改和完善。\n\n本文档撰写格式符合相关规定，现经导师同意提交学校。文档所提交电子版和打印版一致。"
+    content_font: "宋体"
+    content_size: "小四"  # 模板未明确，按常规
+    line_spacing: "1.5倍"
+    first_line_indent: "2字符"
+
+    signature:
+      student: "学生签名："
+      advisor: "指导教师签名："
+      date: "年　　月　日"
+      font: "宋体"
+      size: "小四"
+      alignment: "right"
+      margin_top: "2cm"
+
+    page_format:
+      header: false  # 无页眉
+      header_line: false  # 无页眉横线
+      page_number: false  # 不编页码
+      note: "声明页不编页码，无页眉横线，更无页眉。（最后需要删除）"
+
+# ==================== 摘要 ====================
+abstract:
+  title: "摘　要"  # 中间有空格
+  title_font: "黑体"
+  title_size: "小三"
+  title_alignment: "center"
+  title_line_spacing: "1.5倍"
+
+  body:
+    content: "电子财务预算管理在很多的机构中都发挥着重要的作用...（300字左右）"
+    font: "宋体"
+    size: "小四"
+    line_spacing: "1.5倍"
+    first_line_indent: "2字符"
+    alignment: "justify"
+    rules: |
+      摘要是对整篇文档的概括总结，要求简明精当、忠于原文、突出特色，摘要应具有独立性，即不阅读文档全文，便能获得文中必要的信息。
+      中文摘要中不使用"本文，文中，作者，我（们）"等词，也不能出现文献、公式、特殊字母等。
+      描述背景以及提出该文档题目的原因，描述系统的主要功能，最后再做一个总结。
+      不要用"有效、性能更优"作笼统性概括，不要使用绝对化的语句。
+
+  keywords:
+    label: "关键词"
+    label_font: "黑体"
+    label_size: "小四"
+    label_line_spacing: "1.5倍"
+
+    keywords_list: ["电子财务预算", "跨平台", "B/S 架构"]
+    keywords_font: "宋体"
+    keywords_size: "小四"
+    keywords_line_spacing: "1.5倍"
+    separator: "；"  # 中文分号
+    last_no_punctuation: true  # 最后一个关键词后面没有标点符号
+    count: "3-6个"
+    rule: "从题名、摘要、正文中抽出若干个能表达全文内容主题的单词或术语，对文档的研究范围、方向、主要观点、内容作出标志，要求是与文章相关的专业领域术语，作者自己在文章提出的一些算法名等一般不列为关键词。"
+
+# ==================== 英文摘要 ====================
+abstract_en:
+  title: "Research on the Degrdation Kinetics and Mechanism of OG over Sn(IV) Doped TiO~2~/AC"
+  title_font: "Times New Roman"
+  title_size: "小三"
+  title_line_spacing: "单倍"
+  title_bold: true
+  title_case: "首字母大写"  # 模板明确
+
+  heading: "Abstract"
+  heading_font: "Times New Roman"
+  heading_size: "小四"
+  heading_line_spacing: "1.5倍"
+  heading_bold: true
+
+  body:
+    content: "Sn(IV) doped TiO~2~/AC photocatalyst was prepared by Sol-gel method. The different initial concentration of OG were used to study the degration kinetics of Orange G. The results showed that, the kinetics of this reaction was in accordance with Langmuir-Hinshelwood equation┅┅"
+    font: "Times New Roman"
+    size: "小四"
+    line_spacing: "1.5倍"
+    alignment: "justify"
+
+  keywords:
+    label: "Keywords"
+    label_font: "Times New Roman"
+    label_size: "小四"
+    label_line_spacing: "1.5倍"
+    label_bold: true
+
+    keywords_list: ["Sn(IV)+ TiO~2~/AC", "Orange G", "kinetics"]
+    keywords_font: "Times New Roman"
+    keywords_size: "小四"
+    keywords_line_spacing: "1.5倍"
+    separator: "；"
+
+# ==================== 目录 ====================
+toc:
+  title: "目　录"
+  title_font: "黑体"
+  title_size: "小二"
+  title_alignment: "center"
+
+  levels:
+    level1:  # 一级标题（章）
+      font: "黑体"
+      size: "小四"
+      line_spacing: "1.5倍"
+      indent: "0字符"  # 顶格
+      dot_leader: true  # 点线
+      page_number_right: true
+
+    level2:  # 二级标题（节）
+      font: "宋体"
+      size: "小四"
+      line_spacing: "1.5倍"
+      indent: "1字符"  # 缩进1字符
+      dot_leader: true
+      page_number_right: true
+
+    level3:  # 三级标题（小节）
+      font: "宋体"
+      size: "小四"
+      line_spacing: "1.5倍"
+      indent: "2字符"
+      dot_leader: true
+      page_number_right: true
+
+  include_levels: 3  # 目录包含到三级标题
+  auto_update: true  # 建议自动更新
+
+# ==================== 章节与标题 ====================
+chapters:
+  numbering:
+    pattern: "1, 1.1, 1.1.1"  # 阿拉伯数字编号
+    chapter_prefix: ""  # 无前缀
+    appendix_pattern: "A, A.1, A.1.1"  # 附录编号
+
+  title:  # 章标题（一级）
+    font: "黑体"
+    size: "小三"
+    line_spacing: "1.5倍"
+    alignment: "left"  # 顶格，模板明确"顶格"而非居中
+    bold: true
+    space_before: "0行"
+    space_after: "0行"
+    keep_with_next: true  # 与下文同页
+
+  sections:
+    level2:  # 二级标题 如"1.1"
+      font: "黑体"
+      size: "小四"
+      line_spacing: "1.5倍"
+      alignment: "left"  # 顶格
+      bold: true
+      space_before: "0行"
+      space_after: "0行"
+
+    level3:  # 三级标题 如"1.1.1"
+      font: "黑体"  # 模板示例中三级标题为黑体
+      size: "小四"
+      line_spacing: "1.5倍"
+      alignment: "left"
+      bold: true
+      space_before: "0行"
+      space_after: "0行"
+
+    level4:  # 四级标题
+      font: "宋体"  # 模板未明确，按常规
+      size: "小四"
+      line_spacing: "1.5倍"
+      alignment: "left"
+      bold: true
+      space_before: "0行"
+      space_after: "0行"
+
+  body:
+    font: "宋体"
+    size: "小四"
+    line_spacing: "1.5倍"
+    alignment: "justify"  # 两端对齐
+    first_line_indent: "2字符"  # 首行缩进2字符
+
+    lists:  # 列表项
+      bullet_font: "宋体"
+      bullet_size: "小四"
+      indent: "2字符"
+
+# ==================== 图表公式 ====================
+figures:
+  numbering: "图1-1"  # 章内编号，如图4-2
+  numbering_style: "逐章编序"  # 或"全文统一编序"
+
+  caption:
+    position: "below"  # 图题在图下方
+    font: "宋体"
+    size: "五号"
+    line_spacing: "单倍"
+    alignment: "center"
+    label_bold: false  # "图3-1"不加粗
+    separator: " "  # 编号和标题之间的分隔符
+
+  note:  # 图注
+    font: "宋体"
+    size: "五号"
+    line_spacing: "单倍"
+    position: "below_caption"  # 在图题下方或图的一侧
+
+  format:
+    vector_required: true  # 必须是矢量图
+    exception: "风景照片除外"
+    resolution: "300dpi"  # 建议分辨率
+    color: "black_and_white"  # 建议黑白或灰度
+
+  placement: "离正文首次出现处的近处，不应过分超前或拖后"
+  cross_page: "尽量不跨页"
+
+tables:
+  numbering: "表2-1"  # 章内编号，如表4-1
+  numbering_style: "逐章编序"  # 或"全文统一编序"
+
+  caption:
+    position: "above"  # 表题在表上方
+    font: "宋体"
+    size: "五号"
+    line_spacing: "单倍"
+    alignment: "center"
+    label_bold: false
+    separator: " "
+
+  style:
+    type: "三线表"  # 模板明确要求三线表
+    border:
+      top: "1.5pt"  # 上粗线
+      header_bottom: "1pt"  # 表头下细线
+      bottom: "1.5pt"  # 下粗线
+      vertical: "none"  # 无竖线
+    cell:
+      alignment: "center"  # 单元格内容居中
+      vertical_alignment: "middle"
+      padding: "4pt"
+
+  header:
+    font: "黑体"
+    size: "五号"
+    line_spacing: "单倍"
+    bold: true
+
+  body:
+    font: "宋体"
+    size: "五号"
+    line_spacing: "单倍"
+
+  note:  # 表注
+    font: "宋体"
+    size: "五号"
+    line_spacing: "单倍"
+    alignment: "left"
+    position: "below_table"
+
+equations:
+  numbering: "(1.1)"  # 章内编号
+  numbering_position: "right"  # 右对齐
+  alignment: "center"  # 公式居中
+  font: "Times New Roman"  # 公式字体
+  size: "11pt"  # 建议大小
+  line_spacing: "1.5倍"
+
+  intext_ref: "(1.1)"  # 文中引用格式
+
+  editor: "Mathtype"  # 建议公式编辑器
+
+# ==================== 参考文献 ====================
+references:
+  title: "参考文献"
+  title_font: "黑体"
+  title_size: "小三"
+  title_alignment: "center"
+  title_line_spacing: "1.5倍"
+
+  list:
+    font: "宋体"
+    size: "五号"
+    line_spacing: "单倍"
+    alignment: "left"  # 顶格
+    indent: "0字符"  # 顶格
+    hanging_indent: "0字符"  # 无悬挂缩进
+    spacing_between: "0行"  # 条目之间无空行
+
+    requirements:
+      min_count: 15  # 最少15篇
+      english_min: 5  # 至少包含5篇英文文献
+      ordering: "连续编号"
+
+  format: "GB/T 7714-2015"  # 国家标准
+
+  types:
+    journal_article:  # 期刊文章[J]
+      pattern: "[序号] 作者．文档题目[J]．期刊名称，年，卷(期)：起止页码．"
+      example: "[1] 姓在前名在后，姓在前名在后，姓在前名在后 et al. Photocatalytic degradation of azo dye acid red 14 in water: investigation of the effect of operational parameters[J]. Journal of Photochemistry and Photobiology A: Chemistry，2003，157(1): 111-116."
+
+    book:  # 专著[M]
+      pattern: "[序号] 编者或作者．书名[M]．出版地：出版社，出版年，起止页码．"
+      example: "[3] 国家环保局《水和废水监测分析方法》编委会主编，水和废水监测分析方法（第三版）[M]．北京：中国环境科学出版社，1989．"
+
+    thesis:  # 学位文档[D]
+      pattern: "[序号] 作者．文档题目[D]．保存地：保存单位，年份．"
+
+    patent:  # 专利[P]
+      pattern: "[序号] 专利所有者．专利题名[P]．专利国别：专利号，出版日期．"
+
+    electronic:  # 电子文献
+      pattern: "[序号] 主要责任者．电子文献题名[EB/OL]．电子文献的出处或可获得地址，发表或更新日期/引用日期．"
+
+  author_rules:
+    chinese:
+      max_display: 3  # 三个及以下全部写出
+      more_than_3: "等"  # 三个以上加"等"
+      separator: "，"  # 作者之间用逗号
+
+    english:
+      max_display: 3
+      more_than_3: "et al"
+      separator: ", "
+
+# ==================== 引用与注释 ====================
+citations:
+  intext:
+    format: "上标"  # 上标格式
+    marker: "[¹]"  # 方括号上标
+    multiple_continuous: "用半字线连接，如[¹⁻³]"  # 连续序号用-
+    multiple_discontinuous: "用逗号分隔，如[¹,³,⁵]"  # 不连续用逗号
+    position: "句末标点前"  # 如"提高25％[¹]。"，在句号前
+
+    rule: |
+      只有文献第一次在文中出现时才编序号，一篇文献只有一个序号，即使某文献在文中被多次引用，但在几个引用处都要标注同一个序号。
+      如果在正文的一处引用了多篇文献，标注时只用一个方括号，括号内列写这几篇文献的序号。
+
+  footnotes:
+    type: "页下脚注"  # 脚注
+    numbering: "分页编码"  # 每页重新编号
+    marker: "①"  # 圈码标识
+    font: "宋体"
+    size: "小五"  # 通常比正文小
+    line_spacing: "单倍"
+
+    usage: "解释某些内容，或者引文来自经典著作、领导讲话、文件法规、内部资料、工具辞书，以及转引自有关文章"
+
+# ==================== 附录 ====================
+appendix:
+  numbering: "A, B, C"  # 附录编号
+  title_font: "黑体"
+  title_size: "小三"
+  title_alignment: "center"
+  title_line_spacing: "1.5倍"
+
+  section_level2:  # 附录内二级标题
+    font: "黑体"
+    size: "小四"
+    line_spacing: "1.5倍"
+    alignment: "left"
+
+  content_font: "宋体"
+  content_size: "小四"
+  content_line_spacing: "1.5倍"
+  content_first_line_indent: "2字符"
+
+# ==================== 致谢 ====================
+acknowledgments:
+  title: "致　谢"
+  title_font: "黑体"
+  title_size: "小三"
+  title_alignment: "center"
+  title_line_spacing: "1.5倍"
+
+  body:
+    content: "在文档的准备和写作过程中，笔者得到了XXX老师的悉心指导和热情帮助......"
+    font: "宋体"
+    size: "小四"
+    line_spacing: "1.5倍"
+    first_line_indent: "2字符"
+    alignment: "justify"
+
+  signature:
+    name: "XXX"
+    date: "XXXX年XX月于河南师范大学"
+    font: "宋体"
+    size: "小四"
+    alignment: "right"
+    margin_top: "1cm"
+
+  rule: "不要直接复制他人的致谢，甚至连名字都没有修改的。摘要和致谢都是审稿专家会看的内容。"
+
+# ==================== 提交要求 ====================
+submission:
+  formats:
+    - "Word"
+    - "PDF"
+
+  file_naming: "学号_姓名_文档题目"
+  consistency: "文档所提交电子版和打印版一致"
+
+  print:
+    color: "黑白打印"
+    duplex: "双面打印"  # 建议
+    binding: "左侧装订"
+
+# ==================== 模板说明 ====================
+notes:
+  - "模板中标记为『需要删除』的声明页，在最终提交版本中应删除"
+  - "所有图表必须是矢量图（风景照片除外）"
+  - "参考文献需15篇以上，至少包含5篇英文文献"
+  - "摘要中不能出现『本文、文中、作者、我（们）』等词"
+  - "表格统一采用三线表格式"

@@ -1,0 +1,559 @@
+metadata:
+  university: "河南师范大学"
+  document_type: "本科毕业文档"
+  version: "fixed-2.0"
+  last_updated: "2026-03-13"
+  language: "zh-CN"
+  encoding: "UTF-8"
+
+page:
+  size: A4
+  orientation: portrait
+  margin:
+    top: 72.0
+    bottom: 72.0
+    left: 89.85
+    right: 89.85
+    gutter: 0
+  header:
+    distance: 15
+    enabled: true
+    declaration_page: false
+  footer:
+    distance: 15
+    enabled: true
+  pagination:
+    declaration_page: none
+    pre_body: roman
+    main_body: arabic
+    exclude_from_pagination:
+      - ^第[一二三四五六七八九十]+章：.*
+      - ^\d+：.*
+      - ^.*主要介绍.*
+      - ^.*将介绍.*
+    toc_page_mapping: true
+
+styles:
+  cover_student_id:
+    name: 封面学号
+    font: 黑体
+    size: 14.0
+    bold: false
+    italic: false
+    underline: none
+    color: black
+    alignment: left
+    line_spacing: 1.5
+    space_before_pt: 0
+    space_after_pt: 0
+    text_indent: 0pt
+  cover_title:
+    name: 封面文档题目
+    font: 华文中宋
+    size: 20.0
+    bold: true
+    italic: false
+    underline: none
+    color: black
+    alignment: center
+    line_spacing: 1.5
+    space_before_pt: 0
+    space_after_pt: 0
+    text_indent: 0pt
+  cover_label:
+    name: 封面学院/专业/姓名等标签
+    font: 黑体
+    size: 15.0
+    bold: true
+    italic: false
+    underline: none
+    color: black
+    alignment: center
+    line_spacing: 1.5
+    space_before_pt: 0
+    space_after_pt: 0
+    text_indent: 0pt
+  declaration_title:
+    name: 声明标题
+    font: 黑体
+    size: 15.0
+    bold: true
+    italic: false
+    underline: none
+    color: black
+    alignment: center
+    line_spacing: 1.5
+    text_indent: 0pt
+  declaration_body:
+    name: 声明正文
+    font: 宋体
+    size: 12.0
+    bold: false
+    italic: false
+    underline: none
+    color: black
+    alignment: justify
+    line_spacing: 1.5
+    text_indent: 0pt
+
+  abstract_paper_title:
+    name: 摘要上方文档题目
+    font: 黑体
+    size: 15.0
+    bold: true
+    italic: false
+    underline: none
+    color: black
+    alignment: center
+    line_spacing: 1.5
+    text_indent: 0pt
+  abstract_title:
+    name: 摘要标题
+    font: 黑体
+    size: 12.0
+    bold: true
+    italic: false
+    underline: none
+    color: black
+    alignment: left
+    line_spacing: 1.5
+    text_indent: 0pt
+  abstract_body:
+    name: 摘要正文
+    font: 宋体
+    size: 12.0
+    bold: false
+    italic: false
+    underline: none
+    color: black
+    alignment: justify
+    line_spacing: 1.5
+    first_line_indent_chars: 2
+  keywords_label:
+    name: 关键词标签
+    font: 黑体
+    size: 12.0
+    bold: true
+    italic: false
+    underline: none
+    color: black
+    alignment: left
+    line_spacing: 1.5
+    text_indent: 0pt
+  keywords_content:
+    name: 关键词内容
+    font: 宋体
+    size: 12.0
+    bold: false
+    italic: false
+    underline: none
+    color: black
+    alignment: left
+    line_spacing: 1.5
+    text_indent: 0pt
+  english_title:
+    name: 英文题目
+    font: Times New Roman
+    size: 15.0
+    bold: true
+    italic: false
+    underline: none
+    color: black
+    alignment: center
+    line_spacing: 1.0
+    text_indent: 0pt
+  abstract_english_title:
+    name: 英文摘要标题
+    font: Times New Roman
+    size: 12.0
+    bold: true
+    italic: false
+    underline: none
+    color: black
+    alignment: left
+    line_spacing: 1.5
+    text_indent: 0pt
+  abstract_english_body:
+    name: 英文摘要正文
+    font: Times New Roman
+    size: 12.0
+    bold: false
+    italic: false
+    underline: none
+    color: black
+    alignment: justify
+    line_spacing: 1.5
+    first_line_indent_chars: 2
+  keywords_english_label:
+    name: 英文关键词标签
+    font: Times New Roman
+    size: 12.0
+    bold: true
+    italic: false
+    underline: none
+    color: black
+    alignment: left
+    line_spacing: 1.5
+    text_indent: 0pt
+  keywords_english_content:
+    name: 英文关键词内容
+    font: Times New Roman
+    size: 12.0
+    bold: false
+    italic: false
+    underline: none
+    color: black
+    alignment: left
+    line_spacing: 1.5
+    text_indent: 0pt
+
+  toc_title:
+    name: 目录标题
+    font: 黑体
+    size: 18.0
+    bold: true
+    italic: false
+    underline: none
+    color: black
+    alignment: center
+    line_spacing: 1.5
+    priority: 100
+    apply_to: toc_only
+    text_indent: 0pt
+  toc_heading1:
+    name: 目录一级标题
+    font: 黑体
+    size: 12.0
+    bold: true
+    italic: false
+    underline: none
+    color: black
+    alignment: left
+    line_spacing: 1.5
+    priority: 90
+    apply_to: toc_only
+    text_indent: 0pt
+    alignment_center: true
+  toc_heading2:
+    name: 目录二级标题
+    font: 宋体
+    size: 12.0
+    bold: false
+    italic: false
+    underline: none
+    color: black
+    alignment: left
+    line_spacing: 1.5
+    priority: 80
+    apply_to: toc_only
+    text_indent: 0pt
+
+  heading1:
+    name: 正文一级标题
+    font: 黑体
+    size: 15.0
+    bold: true
+    italic: false
+    underline: none
+    color: black
+    alignment: left
+    line_spacing: 1.5
+    space_before_pt: 18
+    space_after_pt: 12
+    numbering: "X "
+    exclude_text:
+      - "：主要介绍"
+      - "：将介绍"
+      - "：概述"
+    apply_to: body_only
+    text_indent: 0pt
+  heading2:
+    name: 正文二级标题
+    font: 黑体
+    size: 12.0
+    bold: true
+    italic: false
+    underline: none
+    color: black
+    alignment: left
+    line_spacing: 1.5
+    space_before_pt: 12
+    space_after_pt: 9
+    numbering: "X.X "
+    apply_to: body_only
+    text_indent: 0pt
+  heading3:
+    name: 正文三级标题
+    font: 黑体
+    size: 12.0
+    bold: false
+    italic: false
+    underline: none
+    color: black
+    alignment: left
+    line_spacing: 1.5
+    space_before_pt: 9
+    space_after_pt: 6
+    numbering: "X.X.X "
+    apply_to: body_only
+    text_indent: 0pt
+
+  body_text:
+    name: 正文
+    font: 宋体
+    size: 12.0
+    bold: false
+    italic: false
+    underline: none
+    color: black
+    alignment: justify
+    line_spacing: 1.5
+    first_line_indent_chars: 2
+    reference_annotation: "上标[数字]"
+  body_para_exclude:
+    name: 排除的概述文本
+    exclude_patterns:
+      - ^第[一二三四五六七八九十]+章：.*
+      - ^\d+：.*
+    text_indent: 0pt
+
+  table_caption:
+    name: 表题
+    font: 宋体
+    size: 10.5
+    bold: false
+    italic: false
+    underline: none
+    color: black
+    alignment: center
+    line_spacing: 1.0
+    numbering: "表X-X"
+    text_indent: 0pt
+  table_header:
+    name: 表内标题
+    font: 黑体
+    size: 10.5
+    bold: true
+    italic: false
+    underline: none
+    color: black
+    alignment: center
+    line_spacing: 1.0
+    border: "三线表格"
+    text_indent: 0pt
+  table_content:
+    name: 表内内容
+    font: 宋体
+    size: 10.5
+    bold: false
+    italic: false
+    underline: none
+    color: black
+    alignment: center
+    line_spacing: 1.0
+    text_indent: 0pt
+  table_note:
+    name: 表注
+    font: 宋体
+    size: 10.5
+    bold: false
+    italic: false
+    underline: none
+    color: black
+    alignment: left
+    line_spacing: 1.0
+    text_indent: 0pt
+
+  figure_caption:
+    name: 图题
+    font: 宋体
+    size: 10.5
+    bold: false
+    italic: false
+    underline: none
+    color: black
+    alignment: center
+    line_spacing: 1.5
+    numbering: "图X-X"
+    type: "矢量图（非风景照片）"
+    text_indent: 0pt
+  figure_note:
+    name: 图注
+    font: 宋体
+    size: 10.5
+    bold: false
+    italic: false
+    underline: none
+    color: black
+    alignment: left
+    line_spacing: 1.5
+    text_indent: 0pt
+
+  ref_title:
+    name: 参考文献标题
+    font: 黑体
+    size: 15.0
+    bold: true
+    italic: false
+    underline: none
+    color: black
+    alignment: center
+    line_spacing: 1.5
+    text_indent: 0pt
+  ref_entry:
+    name: 参考文献条目
+    font: 宋体
+    size: 10.5
+    bold: false
+    italic: false
+    underline: none
+    color: black
+    alignment: left
+    line_spacing: 1.0
+    numbering: "[数字]"
+    quantity: "≥15篇（英文≥5篇）"
+    author_rule: "≤3人全列，>3人加等/et al"
+    type_marker:
+      - "专著[M]"
+      - "文档集[C]"
+      - "报纸文章[N]"
+      - "期刊文章[J]"
+      - "学位文档[D]"
+      - "报告[R]"
+      - "标准[S]"
+      - "专利[P]"
+    text_indent: 0pt
+
+  acknowledgement_title:
+    name: 致谢标题
+    font: 黑体
+    size: 15.0
+    bold: true
+    italic: false
+    underline: none
+    color: black
+    alignment: center
+    line_spacing: 1.5
+    text_indent: 0pt
+  acknowledgement_body:
+    name: 致谢正文
+    font: 宋体
+    size: 12.0
+    bold: false
+    italic: false
+    underline: none
+    color: black
+    alignment: justify
+    line_spacing: 1.5
+    first_line_indent_chars: 2
+  acknowledgement_sign:
+    name: 致谢落款
+    font: 宋体
+    size: 12.0
+    bold: false
+    italic: false
+    underline: none
+    color: black
+    alignment: right
+    line_spacing: 1.5
+    text_indent: 0pt
+
+  annotation:
+    name: 页下脚注
+    font: 宋体
+    size: 10.5
+    bold: false
+    italic: false
+    underline: none
+    color: black
+    alignment: left
+    line_spacing: 1.0
+    numbering: "①②③…"
+    position: "页下脚注，分页编码"
+    text_indent: 0pt
+
+scope:
+  include_table_paragraphs: true
+  include_figure_captions: true
+  include_reference_annotations: true
+  toc_include_only_headings: true
+  toc_max_level: 3
+  toc_style_mapping:
+    heading1: toc_heading1
+    heading2: toc_heading2
+    heading3: toc_heading2
+  force_no_indent:
+    - heading1
+    - heading2
+    - heading3
+    - keywords_label
+    - keywords_content
+    - abstract_title
+    - ref_entry
+    - table_note
+
+detection:
+  heading_patterns:
+    heading1:
+      - ^\d+\s+[\u4e00-\u9fa5]{2,}$
+      - ^(摘\s*要|Abstract|目\s*录|参考文献|致\s*谢)$
+    heading2:
+      - ^\d+\.\d+\s+[\u4e00-\u9fa5]{2,}$
+    heading3:
+      - ^\d+\.\d+\.\d+\s+[\u4e00-\u9fa5]{2,}$
+  toc_heading_patterns:
+    toc_heading1:
+      - ^\d+\s+[\u4e00-\u9fa5]{2,}$
+    toc_heading2:
+      - ^\d+\.\d+\s+[\u4e00-\u9fa5]{2,}$
+  exclude_heading_patterns:
+    - ^第[一二三四五六七八九十]+章：.*
+    - ^\d+：.*
+    - ^.*主要介绍.*
+    - ^.*将介绍.*
+    - ^.*概述.*
+  reference_patterns:
+    - ^\[\d+\]
+    - ^\d+\.
+    - ^[A-Z][a-z]+,\s\d{4}
+  table_caption_patterns:
+    - ^表\d+-\d+
+    - ^表\d+
+  figure_caption_patterns:
+    - ^图\d+-\d+
+    - ^图\d+
+  annotation_patterns:
+    - ^①
+    - ^②
+  no_indent_patterns:
+    - ^关键词：
+    - ^Keywords:
+    - ^\[\d+\]
+    - ^注：
+
+processing:
+  update_toc: true
+  update_captions: false
+  preserve_original_styles: false
+  numbering:
+    table: "连续编号/逐章编号"
+    figure: "连续编号/逐章编号"
+    reference: "连续编号"
+  force_align_left:
+    - heading1
+    - heading2
+    - heading3
+    - ref_entry
+  error_handling:
+    missing_style: warn
+    invalid_font: use_default
+    log_level: info
+
+output:
+  format: docx
+  compression: true
+  embed_fonts: false
+  backup_original: true
+  backup_suffix: _backup
+  save_path: ./output/
+  auto_adjust_indent: true

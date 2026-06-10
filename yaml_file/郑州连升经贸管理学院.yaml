@@ -1,0 +1,193 @@
+scope:
+  include_table_paragraphs: true
+level_mapping:
+  default_body_style: Normal
+  heading_styles:
+    1: Heading 1
+    2: Heading 2
+    3: Heading 3
+  text_patterns:
+  - pattern: ^[0-9]{1,2}\s+
+    level: 1
+  - pattern: ^[0-9]{1,2}\.[0-9]{1,2}\s*
+    level: 2
+  - pattern: ^[0-9]{1,2}\.[0-9]{1,2}\.[0-9]{1,2}\s*
+    level: 3
+  - pattern: ^参考文献[:：]?\s*$
+    level: 1
+  - pattern: ^致谢[:：]?\s*$
+    level: 1
+  - pattern: ^摘要[:：]?\s*$
+    level: 1
+styles:
+  Normal:
+    font:
+      size_pt: 10.5
+    paragraph:
+      alignment: justify
+  Heading 1:
+    font:
+      size_pt: 24.0
+    paragraph:
+      space_before_pt: 24.0
+      space_after_pt: 4.0
+  Heading 2:
+    font:
+      size_pt: 20.0
+    paragraph:
+      space_before_pt: 8.0
+      space_after_pt: 4.0
+  Heading 3:
+    font:
+      size_pt: 16.0
+    paragraph:
+      space_before_pt: 8.0
+      space_after_pt: 4.0
+  Heading 4:
+    font:
+      size_pt: 14.0
+    paragraph:
+      space_before_pt: 4.0
+      space_after_pt: 2.0
+  Heading 5:
+    font:
+      size_pt: 12.0
+    paragraph:
+      space_before_pt: 4.0
+      space_after_pt: 2.0
+  Heading 6:
+    font:
+      bold: true
+    paragraph:
+      space_before_pt: 2.0
+  Heading 7:
+    font:
+      bold: true
+    paragraph:
+      space_before_pt: 2.0
+  toc 7:
+    font:
+      size_pt: 10.0
+    paragraph:
+      alignment: left
+  Body Text:
+    font:
+      ascii: Calibri
+      eastAsia: 宋体
+    paragraph:
+      space_after_pt: 6.0
+  toc 5:
+    font:
+      size_pt: 10.0
+    paragraph:
+      alignment: left
+  toc 3:
+    font:
+      size_pt: 10.0
+    paragraph:
+      alignment: left
+  toc 8:
+    font:
+      size_pt: 10.0
+    paragraph:
+      alignment: left
+  Footer:
+    font:
+      size_pt: 9.0
+    paragraph:
+      alignment: left
+  Header:
+    font:
+      size_pt: 9.0
+    paragraph:
+      alignment: center
+  toc 1:
+    font:
+      size_pt: 10.0
+      bold: true
+    paragraph:
+      alignment: left
+      space_before_pt: 12.0
+      space_after_pt: 6.0
+  toc 4:
+    font:
+      size_pt: 10.0
+    paragraph:
+      alignment: left
+  Subtitle:
+    font:
+      size_pt: 14.0
+    paragraph:
+      alignment: center
+      space_after_pt: 8.0
+  toc 6:
+    font:
+      size_pt: 10.0
+    paragraph:
+      alignment: left
+  toc 2:
+    font:
+      ascii: 黑体
+      eastAsia: 黑体
+      size_pt: 14.0
+    paragraph:
+      alignment: left
+      line_spacing: 1.5
+      space_before_pt: 6.0
+      first_line_indent_chars: 1.0
+  toc 9:
+    font:
+      size_pt: 10.0
+    paragraph:
+      alignment: left
+  Normal (Web):
+    font:
+      ascii: Times New Roman
+      size_pt: 12.0
+  Title:
+    font:
+      size_pt: 28.0
+    paragraph:
+      alignment: center
+      space_after_pt: 4.0
+  Quote:
+    font:
+      italic: true
+    paragraph:
+      alignment: center
+      space_before_pt: 8.0
+      space_after_pt: 8.0
+  Intense Quote:
+    font:
+      italic: true
+    paragraph:
+      alignment: center
+      space_before_pt: 18.0
+      space_after_pt: 18.0
+  '样式 首行缩进:  2 字符':
+    font:
+      ascii: Calibri
+      eastAsia: 宋体
+    paragraph:
+      alignment: center
+  毕业设计（文档）正文:
+    font:
+      ascii: Times New Roman
+      eastAsia: 宋体
+      size_pt: 12.0
+    paragraph:
+      line_spacing: 1.25
+      first_line_indent_chars: 0.833
+  表内容:
+    font:
+      ascii: 宋体
+      eastAsia: 宋体
+      size_pt: 12.0
+  TOC 标题1:
+    font:
+      size_pt: 16.0
+    paragraph:
+      alignment: left
+      line_spacing: 1.0791666666666666
+      space_before_pt: 12.0
+      space_after_pt: 0.0

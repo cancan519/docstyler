@@ -1,0 +1,174 @@
+scope:
+  include_table_paragraphs: true
+level_mapping:
+  default_body_style: Normal
+  heading_styles:
+    1: Heading 1
+    2: Heading 2
+    3: Heading 3
+  text_patterns:
+  - pattern: ^[0-9]{1,2}\s+
+    level: 1
+  - pattern: ^[0-9]{1,2}\.[0-9]{1,2}\s*
+    level: 2
+  - pattern: ^[0-9]{1,2}\.[0-9]{1,2}\.[0-9]{1,2}\s*
+    level: 3
+  - pattern: ^参考文献[:：]?\s*$
+    level: 1
+  - pattern: ^致谢[:：]?\s*$
+    level: 1
+  - pattern: ^摘要[:：]?\s*$
+    level: 1
+styles:
+  Normal:
+    font:
+      ascii: Times New Roman
+      eastAsia: 宋体
+      size_pt: 12
+    paragraph:
+      alignment: justify
+      line_spacing: 1.0
+      space_after_pt: 0.0
+      indent_first_line_pt: 7.2  # 首行缩进7.2磅（对应2个字符，1个字符≈3.6磅）
+  Heading 1:
+    font:
+      size_pt: 24.0
+    paragraph:
+      alignment: left
+      line_spacing: 1.1583333333333334
+      space_before_pt: 24.0
+      space_after_pt: 4.0
+  Heading 2:
+    font:
+      size_pt: 20.0
+    paragraph:
+      alignment: left
+      line_spacing: 1.1583333333333334
+      space_before_pt: 8.0
+      space_after_pt: 4.0
+  Heading 3:
+    font:
+      size_pt: 16.0
+    paragraph:
+      alignment: left
+      line_spacing: 1.1583333333333334
+      space_before_pt: 8.0
+      space_after_pt: 4.0
+  Heading 4:
+    font:
+      size_pt: 14.0
+    paragraph:
+      alignment: left
+      line_spacing: 1.1583333333333334
+      space_before_pt: 4.0
+      space_after_pt: 2.0
+  Heading 5:
+    font:
+      size_pt: 12.0
+    paragraph:
+      alignment: left
+      line_spacing: 1.1583333333333334
+      space_before_pt: 4.0
+      space_after_pt: 2.0
+  Heading 6:
+    font:
+      size_pt: 11.0
+      bold: true
+    paragraph:
+      alignment: left
+      line_spacing: 1.1583333333333334
+      space_before_pt: 2.0
+  Heading 7:
+    font:
+      size_pt: 11.0
+      bold: true
+    paragraph:
+      alignment: left
+      line_spacing: 1.1583333333333334
+      space_before_pt: 2.0
+  Heading 8:
+    font:
+      size_pt: 11.0
+    paragraph:
+      alignment: left
+      line_spacing: 1.1583333333333334
+  Heading 9:
+    font:
+      size_pt: 11.0
+    paragraph:
+      alignment: left
+      line_spacing: 1.1583333333333334
+  Title:
+    font:
+      size_pt: 28.0
+    paragraph:
+      alignment: center
+      space_after_pt: 4.0
+  Subtitle:
+    font:
+      size_pt: 14.0
+    paragraph:
+      alignment: center
+      line_spacing: 1.1583333333333334
+      space_after_pt: 8.0
+  Quote:
+    font:
+      size_pt: 11.0
+      italic: true
+    paragraph:
+      alignment: center
+      line_spacing: 1.1583333333333334
+      space_before_pt: 8.0
+      space_after_pt: 8.0
+  List Paragraph:
+    font:
+      size_pt: 11.0
+    paragraph:
+      alignment: left
+      line_spacing: 1.1583333333333334
+      space_after_pt: 8.0
+  Intense Quote:
+    font:
+      size_pt: 11.0
+      italic: true
+    paragraph:
+      alignment: center
+      line_spacing: 1.1583333333333334
+      space_before_pt: 18.0
+      space_after_pt: 18.0
+  Footer:
+    font:
+      size_pt: 9.0
+    paragraph:
+      alignment: left
+  Header:
+    font:
+      size_pt: 9.0
+    paragraph:
+      alignment: center
+  toc 1:
+    font:
+      ascii: 宋体
+      size_pt: 12.0
+    paragraph:
+      alignment: distribute
+      line_spacing: 1.5
+  toc 2:
+    font:
+      size_pt: 12.0
+  摘要关键词:
+    font:
+      eastAsia: 楷体
+      size_pt: 9.0
+    paragraph:
+      line_spacing: 1.3
+      space_after_pt: 0.0
+  TOC Heading:
+    font:
+      ascii: 等线 Light
+      eastAsia: 等线 Light
+      size_pt: 16.0
+    paragraph:
+      line_spacing: 1.0791666666666666
+      space_before_pt: 12.0
+      space_after_pt: 0.0
